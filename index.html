@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>俄罗斯方块</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <section class="panel game-panel">
+        <h1>俄罗斯方块</h1>
+        <canvas id="game" width="300" height="600" aria-label="俄罗斯方块游戏画布"></canvas>
+      </section>
+
+      <aside class="panel info-panel">
+        <h2>游戏信息</h2>
+        <dl>
+          <div class="stat-row"><dt>分数</dt><dd id="score">0</dd></div>
+          <div class="stat-row"><dt>等级</dt><dd id="level">1</dd></div>
+          <div class="stat-row"><dt>已消行数</dt><dd id="lines">0</dd></div>
+        </dl>
+
+        <div class="controls">
+          <button id="startBtn">开始 / 重新开始</button>
+          <button id="pauseBtn">暂停</button>
+        </div>
+
+        <h3>操作说明</h3>
+        <ul>
+          <li>← →：左右移动</li>
+          <li>↑：旋转</li>
+          <li>↓：加速下落</li>
+          <li>空格：瞬间落地</li>
+          <li>P：暂停/继续</li>
+        </ul>
+
+        <p id="status" class="status">点击「开始」开始游戏。</p>
+      </aside>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
